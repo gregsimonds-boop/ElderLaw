@@ -1,0 +1,85 @@
+:root{--ink:#242b26;--muted:#68716a;--paper:#f7f5ef;--white:#fffefa;--sage:#667768;--line:#deded5;--gold:#b18b5b}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif;font-size:16px;line-height:1.75}
+    h1,h2,h3,.serif{font-family:"Playfair Display",serif;font-weight:400;line-height:1.13}
+    h2{text-transform:uppercase;letter-spacing:.045em}
+    .script{font-family:"Pinyon Script",cursive;text-transform:none;letter-spacing:0;color:var(--gold);font-weight:400}
+    .eyebrow{font-size:.69rem;letter-spacing:.19em;text-transform:uppercase;color:var(--sage);font-weight:700}
+    a{color:inherit}
+    .navbar{position:fixed;z-index:20;inset:0 0 auto;padding:17px 0;transition:background .35s,border-color .35s;border-bottom:1px solid transparent}
+    .navbar.scrolled{background:rgba(247,245,239,.9);backdrop-filter:blur(14px);border-color:rgba(36,43,38,.1)}
+    .brand{font-family:"Playfair Display",serif;font-size:1.05rem;line-height:1.1;text-decoration:none;letter-spacing:.02em}
+    .brand small{display:block;font-family:"DM Sans",sans-serif;font-size:.56rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-top:5px}
+    .nav-link{font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink)!important;padding-inline:15px!important}
+    .nav-cta{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--sage);border-radius:99px;padding:10px 19px;text-decoration:none;color:var(--ink);transition:.25s}
+    .nav-cta:hover{background:var(--sage);color:white}
+    .hero{height:100svh;min-height:650px;position:relative;background:#303832}
+    .hero-sticky{height:100%;position:sticky;top:0;overflow:hidden}
+    .hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.03);transition:transform .12s linear}
+    .hero-img.second{opacity:0;transition:opacity .4s}
+    .hero-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(19,27,23,.64),rgba(19,27,23,.15) 70%),linear-gradient(0deg,rgba(14,21,18,.48),transparent 60%)}
+    .hero-content{position:absolute;left:max(7vw,24px);right:24px;bottom:10%;color:#fff;max-width:850px}
+    .hero-content .eyebrow{color:#e0d2b9}
+    .hero h1{font-size:clamp(3rem,7.4vw,7.25rem);text-transform:uppercase;letter-spacing:.025em;margin:20px 0 22px}
+    .hero p{max-width:510px;color:rgba(255,255,255,.86);font-size:1.03rem}
+    .hero-link{display:inline-flex;align-items:center;gap:13px;margin-top:22px;color:white;text-decoration:none;font-size:.72rem;text-transform:uppercase;letter-spacing:.15em;border-bottom:1px solid rgba(255,255,255,.55);padding-bottom:9px}
+    .hero-link i{font-size:1rem}
+    .hero-index{position:absolute;right:6vw;bottom:11%;color:#fff;font-size:.68rem;letter-spacing:.15em}
+    .breadcrumb{padding:24px 0 0;font-size:.72rem;color:var(--muted)}
+    .breadcrumb a{text-decoration:none}
+    .section-pad{padding:105px 0}
+    .intro{padding-top:80px}
+    .intro h2{font-size:clamp(1.75rem,3vw,2.7rem);max-width:800px;color:#6c2928;margin:19px 0 27px}
+    .lead-copy{font-family:"Playfair Display",serif;font-size:1.25rem;line-height:1.65;color:#3f4941}
+    .body-copy{color:#626b64}
+    .editorial{max-width:910px;margin:auto}
+    .feature-photo{position:relative;height:560px;overflow:hidden}
+    .feature-photo img{width:100%;height:100%;object-fit:cover;transition:transform 1s}
+    .feature-photo:hover img{transform:scale(1.035)}
+    .photo-note{position:absolute;left:24px;bottom:22px;background:var(--white);padding:14px 18px;font-size:.66rem;letter-spacing:.13em;text-transform:uppercase}
+    .two-col{display:grid;grid-template-columns:1fr 1fr;gap:8vw;align-items:center}
+    .two-col h2{font-size:clamp(2rem,4vw,3.7rem);margin:18px 0 25px}
+    .quote-card{background:#e9e9df;padding:48px;position:relative}
+    .quote-card:before{content:"“";font-family:"Playfair Display",serif;color:var(--gold);font-size:5rem;line-height:.8}
+    .quote-card p{font-family:"Playfair Display",serif;font-size:1.35rem;line-height:1.6;margin:12px 0 0}
+    .practice{background:#eeeDE5}
+    .practice-head{max-width:700px;margin-bottom:45px}
+    .practice-head h2{font-size:clamp(2rem,4vw,3.4rem);margin:17px 0}
+    .practice-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #cfd1c8;border-left:1px solid #cfd1c8}
+    .practice-item{min-height:180px;border-right:1px solid #cfd1c8;border-bottom:1px solid #cfd1c8;padding:26px 25px;transition:background .25s,transform .25s}
+    .practice-item:hover{background:#f9f8f2;transform:translateY(-3px)}
+    .practice-item i{font-size:1.2rem;color:var(--sage)}
+    .practice-item h3{font-size:1.1rem;margin:17px 0 8px}
+    .practice-item p{color:var(--muted);font-size:.85rem;line-height:1.6;margin:0}
+    .statement{padding:110px 0;text-align:center;background:#28332d;color:white}
+    .statement h2{font-size:clamp(2.1rem,4.7vw,4.4rem);max-width:900px;margin:22px auto}
+    .statement .eyebrow{color:#d1bd9e}
+    .statement p{max-width:650px;margin:22px auto;color:#d4d9d3}
+    .statement .nav-cta{display:inline-block;color:white;border-color:#b9c6ba;margin-top:12px}
+    .statement .nav-cta:hover{background:#f7f5ef;color:var(--ink)}
+    .closing{padding:105px 0}
+    .closing h2{font-size:clamp(2rem,4vw,3.6rem);margin:15px 0 24px}
+    footer{background:#202923;color:#e9ece7;padding:55px 0 25px}
+    .footer-line{border-top:1px solid rgba(255,255,255,.18);margin-top:38px;padding-top:19px;font-size:.7rem;color:#b6beb7}
+    .reveal{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s ease}
+    .reveal.visible{opacity:1;transform:none}
+    @media(max-width:767px){
+      .navbar{padding:13px 0}
+      .navbar .nav-link{display:none}
+      .hero{min-height:640px}
+      .hero-content{bottom:12%}
+      .hero-index{display:none}
+      .section-pad{padding:75px 0}
+      .intro{padding-top:50px}
+      .feature-photo{height:390px;margin-top:10px}
+      .two-col{grid-template-columns:1fr;gap:36px}
+      .quote-card{padding:32px}
+      .practice-grid{grid-template-columns:1fr 1fr}
+      .practice-item{padding:20px 16px;min-height:170px}
+      .statement{padding:78px 0}
+    }
+    @media(max-width:420px){.practice-grid{grid-template-columns:1fr}.nav-cta{padding:8px 12px;font-size:.62rem}.brand{font-size:.94rem}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+/* Referral call presentation and readable hero. */
+.elder-banner{display:flex;justify-content:center;align-items:center;gap:20px;padding:12px 20px;position:sticky;top:0;z-index:1000;background:#263d32;color:white;text-decoration:none;text-align:center}.elder-banner span{font-size:11px;font-weight:700}.elder-banner strong{font-size:29px;white-space:nowrap}.navbar{position:relative;inset:auto;background:var(--paper)}.navbar .container-fluid{gap:16px;flex-wrap:wrap}.elder-call{display:inline-block;background:#ead4ad;color:#20372c!important;border-radius:4px;padding:13px 20px;font-size:23px;font-weight:700;text-decoration:none;margin:12px 0}.hero{height:auto;min-height:0}.hero-sticky{position:relative;height:auto;min-height:720px;display:flex;align-items:center;padding:60px max(7vw,24px)}.hero-content{position:relative;inset:auto;max-width:850px}.hero h1{font-size:clamp(2.8rem,6vw,6rem)}.hero-index{display:none}.elder-prep{max-width:1100px;margin:28px auto;padding:24px;background:#e9eee7;color:#263d32}.elder-prep h2{font:700 21px/1.3 'DM Sans',sans-serif;text-transform:none;letter-spacing:normal}.elder-prep p{margin:0}.elder-disclaimer{font-size:13px;line-height:1.6;margin-top:28px;border-top:1px solid #ffffff40;padding-top:22px}.elder-disclaimer p{margin-bottom:12px}.elder-disclaimer a{color:inherit}.elder-policy{max-width:900px;margin:0 auto;padding:50px 24px}.elder-policy h1{font-size:42px}.elder-policy h2{font-size:24px;margin-top:28px}@media(max-width:767px){.elder-banner{flex-direction:column;gap:0}.elder-banner strong{font-size:27px}.elder-banner span{font-size:10px}.navbar .nav-cta{font-size:14px;letter-spacing:normal;white-space:nowrap}.hero-sticky{min-height:0;padding:45px 24px 55px}.hero h1{font-size:clamp(2.6rem,11vw,4rem)}.hero-shade{background:rgba(15,29,20,.68)}.elder-prep{margin:22px 16px}.hero p{font-size:16px}}
